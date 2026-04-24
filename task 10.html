@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Management System</title>
+  <link rel="stylesheet" href="task 10.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Awkum University</div>
+
+    <div class="menu-toggle">&#9776;</div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Students</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>University Management System</h1>
+    <p>Manage students, courses, and academic records efficiently.</p>
+    <a href="#" class="btn">Submit</a>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+  <h2>Our Features</h2>
+
+  <div class="feature-container">
+    <div class="feature-box">
+      <h3>Student Management</h3>
+      <p>Track and manage student records easily.</p>
+    </div>
+
+    <div class="feature-box">
+      <h3>Course Management</h3>
+      <p>Organize courses and schedules efficiently.</p>
+    </div>
+
+    <div class="feature-box">
+      <h3>Easy Access</h3>
+      <p>Access data anytime, anywhere.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 University Management System</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+  const toggle = document.querySelector(".menu-toggle");
+  const navLinks = document.querySelector(".nav-links");
+
+  toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
